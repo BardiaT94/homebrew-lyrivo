@@ -1,0 +1,16 @@
+# Installs the cask on a Mac after every change.
+name: Test
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: macos-15-intel
+    steps:
+      - run: |
+          brew install --cask bardiat94/lyrivo/lyrivo
+          /Applications/Lyrivo.app/Contents/MacOS/lyrivo --version
+          brew uninstall --cask lyrivo
+          test ! -e /Applications/Lyrivo.app
