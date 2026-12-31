@@ -1,6 +1,6 @@
 cask "lyrivo" do
-  version "0.1.1"
-  sha256 "c055d928adce33e51c0b5bac9d89874c207dfaf67ad55f9e3d1c303b9cd5c1d0"
+  version "0.5.0"
+  sha256 "6edbe906dea3c1d90faa2ac3547bcf1ec89db757f615d6651b00bf8d2bb2d6e9"
 
   url "https://github.com/BardiaT94/Lyrivo/releases/download/v#{version}/lyrivo-macos.zip"
   name "Lyrivo"
